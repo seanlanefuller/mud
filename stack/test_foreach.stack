@@ -1,0 +1,3 @@
+#!/home/sean/Desktop/Workspace/mud/bin/tinystack
+"north south east west" foreach say end
+"a" "1 2" foreach concat say end

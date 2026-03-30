@@ -1,0 +1,86 @@
+#!/home/sean/Desktop/Workspace/mud/bin/tinystack
+# -----------------------------------------------------------------------------
+# TinyStack Comprehensive Test Suite
+# Exercises all keywords and features of the language.
+# Usage: ./test_all.stack [param1] [param2] ...
+# -----------------------------------------------------------------------------
+
+# 1. ARITHMETIC & MATH
+push "--- Arithmetic ---" say
+push 10 push 20 add print    # Result: 30
+push 50 push 30 sub print    # Result: 20
+push 6 push 7 mul print      # Result: 42
+push 100 push 10 div print   # Result: 10
+push 16 sqrt print           # Result: 4
+push 2 push 3 pow print      # Result: 8
+push -42 abs print           # Result: 42
+
+# 2. STRING MANIPULATION
+push "--- Strings ---" say
+push "Tiny" push "Stack" concat say   # Hits 'say' -> [OBJECT ...] says: TinyStack
+push "Language" 0 4 substr say        # Result: "Lang"
+push "Language" 4 4 substring say     # Result: "uage" (alias test)
+push "Word" length print              # Result: 4
+
+# 2.5 TYPE CONVERSION
+push "--- Conversion ---" say
+push "123" atoi push 7 add print      # Result: 130
+push 456 itoa push "789" concat say   # Result: "456789"
+
+# 2.7 RANDOMNESS
+push "--- Randomness ---" say
+push 12345 seed
+push 100 rand say                     # Result: a random number < 100
+push 100 rand say                     # Result: another random number < 100
+push "--- Stack ---" say
+push "First" push "Second" swap
+say # Says "First" (was second)
+say # Says "Second" (was first)
+
+push 100 peek
+print # Prints 100
+print # Prints 100 again (peek didn't pop)
+
+push "ToDrop" drop
+# Stack should now be back to previous state
+
+# 4. LOGIC & COMPARISONS
+push "--- Logic ---" say
+push 10 push 20 lt print     # Result: 1 (True)
+push 10 push 20 gt print     # Result: 0 (False)
+push 5 push 5 eq print       # Result: 1 (True)
+push "Apple" push "App" contains print # Result: 1 (True)
+
+# 5. CONTROL FLOW (IF/ELSE)
+push "--- Control Flow ---" say
+push 1
+if
+    push "If branch works" say
+else
+    push "If branch failed" say
+end
+
+# 6. CONTROL FLOW (WHILE LOOP)
+# Count down from 3
+3 store counter
+push "--- While Loop ---" say
+load counter 0 gt # Initial condition for while
+while
+    push "Looping... count: " say
+    load counter print
+    load counter 1 sub store counter
+    load counter 0 gt # Condition for NEXT iteration
+end
+
+# 7. ARGUMENTS & PARAMETERS
+push "--- Arguments ---" say
+push "Count: " say argc print
+push "Arg 0: " say arg 0 say
+
+# 8. ENVIRONMENTAL SENSING (Mocked in standalone)
+push "--- Sensing ---" say
+sense_location say
+sense_exits say
+sense_objects say
+
+push "Test Complete" say

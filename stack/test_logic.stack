@@ -1,0 +1,3 @@
+#!/home/sean/Desktop/Workspace/mud/bin/tinystack
+push 0 if push "TRUE" say else push "FALSE" say end
+push 1 if push "TRUE" say else push "FALSE" say end

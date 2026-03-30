@@ -1,0 +1,2 @@
+#!/home/sean/Desktop/Workspace/mud/bin/tinystack
+"A B" foreach "1 2" foreach swap " Outer:" swap concat " Inner:" concat swap concat say end end

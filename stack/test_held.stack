@@ -1,0 +1,6 @@
+push "Checking held status..." say
+sense_held if
+    push "I am being held!" say
+else
+    push "I am on the ground." say
+end

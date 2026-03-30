@@ -1,0 +1,11 @@
+#!/home/sean/Desktop/Workspace/mud/bin/tinystack -v
+
+one two three print print print
+1 2 3 print print print
+
+#push "1" print
+##push 2 print
+#push 3 push 4 add print
+#push "5" atoi push "6" atoi add print
+#push 3.14 print
+

@@ -1,0 +1,6 @@
+build/
+bin/
+*.o
+world_server
+ai_client
+world.log

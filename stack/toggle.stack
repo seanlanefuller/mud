@@ -1,0 +1,18 @@
+#!/home/sean/Desktop/Workspace/mud/bin/tinystack
+# -----------------------------------------------------------------------------
+# Toggle Test
+# Replicates the user's logic to verify stateful toggling.
+# -----------------------------------------------------------------------------
+
+# First run: state is undefined (defaults to 0)
+# Condition 0 is False -> else block should run
+# Else: push 1 store state push "OFF" say
+load state if push 0 store state push "ON" say else push 1 store state push "OFF" say end
+
+# Second run: state is 1
+# Condition 1 is True -> if block should run
+# If: push 0 store state push "ON" say
+load state if push 0 store state push "ON" say else push 1 store state push "OFF" say end
+
+# Third run: state is 0 again
+load state if push 0 store state push "ON" say else push 1 store state push "OFF" say end

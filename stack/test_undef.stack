@@ -1,0 +1,20 @@
+#!/home/sean/Desktop/Workspace/mud/bin/tinystack
+# -----------------------------------------------------------------------------
+# TinyStack Undefined Variable Test
+# Verifies that loading a missing variable auto-defines it and doesn't underflow.
+# -----------------------------------------------------------------------------
+
+push "--- Testing Undefined Variables ---" say
+
+# 1. Loading an undefined variable should push '0' and NOT underflow 'say'
+# This should say "[OBJECT ...] says: 0"
+load state say
+
+# 2. Loading it again should work (it was auto-defined)
+load state print
+
+# 3. Arithmetic with undefined variables
+# should be 0 + 5 = 5
+load magic_number 5 add print
+
+push "--- Undefined Variable Test Complete ---" say

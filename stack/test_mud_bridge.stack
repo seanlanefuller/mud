@@ -1,0 +1,20 @@
+# Test MUD Bridge operators
+push "--- MUD Bridge Test ---" print
+
+# test mud_look
+mud_look print
+
+# test mud_inventory
+mud_inventory print
+
+# test mud_go (should fail if no exit, but we want to see output)
+"north" mud_go print
+
+# test mud_cmd
+"whoami" mud_cmd print
+
+# test mud_dig
+"A test room" "Test" "up" mud_dig print
+
+# Verify results
+push "Bridge test complete." print

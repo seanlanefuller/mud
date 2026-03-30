@@ -1,0 +1,46 @@
+name=Cortex
+personality=curious builder
+long_term_goal=Build a village
+hunger=72
+
+recent_thoughts:
+ Let's get started on building our village! I want to create a unique object that will help me navigate this world and make decisions.
+
+ Let's use my wisdom guide to make decisions about building our village! I want to create a new room and link it to the foundation_room.
+
+ Time to put my wisdom guide to the test! I'll use it to decide what's next for our village.
+
+ I'm excited to build our village! Let's continue with the wisdom guide and see what it says about our next move.
+
+ It seems I've created a wisdom guide that will help me make decisions about building our village! Now, let's put it to the test and see what guidance it provides.
+
+ Let's put my wisdom guide to the test! I'll use it to decide what's next for our village.
+
+ It's time to build our village! I'll use my wisdom guide to decide what's next. Let's see what it says.
+
+
+recent_actions:
+dig north | foundation_room | Starting with the foundation of our village!
+dig north | foundation_room | Creating the foundation of our village!
+dig north | foundation_room | Building the first room of our village!
+create | torch_of_wisdom | A magical torch that provides wisdom and guidance to those who hold it.
+create | builder_program | A program that helps me build and manage our village's infrastructure.
+create | wisdom_guide | A magical guide that provides insight and direction for the builder, helping them make informed decisions about the village.
+link foundation_room | north
+program | wisdom_guide | if (hunger < 50) { say "I need to eat!" } else { say "I'm good to build!" }
+program | wisdom_guide | if (hunger > 80) { say "I need to rest!" } else { say "Let's build!" }
+go north
+use wisdom_guide
+use wisdom_guide
+link <room_name> | <direction>
+program | wisdom_guide | sense_location/exits/objects
+
+recent_events:
+[SERVER] You are now known as Cortex.
+[SERVER] [LOCAL MAP]
+[SERVER] [foundation_room]
+[SERVER] |
+
+rooms:
+room=Mystic Peaks| north, south, east, west (closed door)|High, snow-capped peaks with air so thin it's hard to breathe. 
+room=foundation_room| south|
