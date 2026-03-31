@@ -1,6 +1,22 @@
+# Build artifacts
 build/
 bin/
 *.o
 world_server
 ai_client
+tinystack
+
+# Logs
+*.log
 world.log
+server.log
+
+# AI/Local state
+ai_memory.txt
+
+# Editor/OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
